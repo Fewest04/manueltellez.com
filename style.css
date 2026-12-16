@@ -46,6 +46,7 @@ main > .spine:first-child, main > article:first-child > .spine:first-child { mar
 .step h3 { color: var(--blue); }
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2.75rem var(--gap); }
 .three { grid-template-columns: repeat(3, 1fr); }
+.four { grid-template-columns: 1fr 1fr; }
 .cols .role, article > .role { margin: .125rem 0 .5rem; }
 .three h3 { color: var(--blue); margin-bottom: .375rem; }
 .cols h3 a { color: inherit; text-decoration: none; }
@@ -208,7 +209,7 @@ html:has(.viewer[open]) { overflow: hidden; }
   .spine { grid-template-columns: 1fr; gap: 1.25rem; margin-top: 3.25rem; }
   .spine::before { margin-bottom: 0; }
   .step { margin-top: 2.5rem; gap: .5rem; }
-  .cols, .three { grid-template-columns: 1fr; gap: 1.75rem; }
+  .cols, .three, .four { grid-template-columns: 1fr; gap: 1.75rem; }
     .lead { font-size: 1.1875rem; }
   .step .hispaniola { padding: 1rem .5rem; }
   .three h3 { margin-bottom: .125rem; }
